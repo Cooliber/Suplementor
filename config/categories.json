@@ -1,0 +1,23 @@
+[
+  { "slug": "energia", "name": "Energia", "description": "Wydolność i subiektywne odczuwanie energii.", "accent": "#dfff4f" },
+  { "slug": "koncentracja", "name": "Koncentracja", "description": "Uwaga, czujność i skupienie na zadaniu.", "accent": "#7dd3fc" },
+  { "slug": "pamiec", "name": "Pamięć", "description": "Zapamiętywanie, przypominanie i uczenie się.", "accent": "#c4b5fd" },
+  { "slug": "nastroj", "name": "Nastrój", "description": "Samopoczucie i regulacja emocjonalna.", "accent": "#f9a8d4" },
+  { "slug": "dieta", "name": "Dieta", "description": "Masa ciała, apetyt i wsparcie żywieniowe.", "accent": "#fdba74" },
+  { "slug": "sen", "name": "Sen", "description": "Zasypianie, ciągłość i jakość snu.", "accent": "#93c5fd" },
+  { "slug": "relaks", "name": "Relaks", "description": "Napięcie, stres i wyciszenie.", "accent": "#99f6e4" },
+  { "slug": "sila", "name": "Siła", "description": "Siła, mięśnie i wydolność fizyczna.", "accent": "#fca5a5" },
+  { "slug": "libido", "name": "Libido", "description": "Funkcje seksualne i pożądanie.", "accent": "#fb7185" },
+  { "slug": "detoks", "name": "Detoks", "description": "Etykieta nawigacyjna dla procesów eliminacji; wymaga szczególnie ostrożnej interpretacji.", "accent": "#86efac" },
+  { "slug": "odpornosc", "name": "Odporność", "description": "Funkcjonowanie układu odpornościowego.", "accent": "#bef264" },
+  { "slug": "witalnosc", "name": "Witalność", "description": "Ogólna kondycja i sprawność organizmu.", "accent": "#fde047" },
+  { "slug": "serce-krazenie", "name": "Serce i krążenie", "description": "Układ sercowo-naczyniowy i przepływ krwi.", "accent": "#f87171" },
+  { "slug": "trawienie-mikrobiom", "name": "Trawienie i mikrobiom", "description": "Przewód pokarmowy, trawienie i mikrobiota.", "accent": "#a3e635" },
+  { "slug": "stawy-kosci", "name": "Stawy, kości i mobilność", "description": "Tkanka kostna, stawy i swoboda ruchu.", "accent": "#d6d3d1" },
+  { "slug": "skora-wlosy-paznokcie", "name": "Skóra, włosy i paznokcie", "description": "Tkanki powierzchniowe i ich kondycja.", "accent": "#fdba8c" },
+  { "slug": "hormony-plodnosc", "name": "Hormony i płodność", "description": "Układ hormonalny i funkcje rozrodcze.", "accent": "#e879f9" },
+  { "slug": "glukoza-insulina", "name": "Metabolizm glukozy i insulina", "description": "Glikemia i gospodarka insulinowa.", "accent": "#fbbf24" },
+  { "slug": "oczy-wzrok", "name": "Oczy i wzrok", "description": "Narząd wzroku i funkcje widzenia.", "accent": "#67e8f9" },
+  { "slug": "watroba", "name": "Wątroba", "description": "Funkcje wątroby i metabolizm związków.", "accent": "#fb923c" },
+  { "slug": "nerki-uklad-moczowy", "name": "Nerki i układ moczowy", "description": "Funkcje nerek i układu moczowego.", "accent": "#60a5fa" }
+]

@@ -220,7 +220,7 @@ jobs:
       - name: Install Dependencies
         run: npm ci
       - name: Build Project
-        run: npm run build -- --no-lint
+        run: npm run build
       - name: Create Artifacts
         run: |
           mkdir -p dist

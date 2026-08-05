@@ -1,49 +1,19 @@
-import { type KnipConfig } from 'knip'
+import type { KnipConfig } from 'knip'
 
 const config: KnipConfig = {
-  next: {
-    entry: [
-      'next.config.{js,ts,cjs,mjs}',
-      'src/{instrumentation,middleware}.{js,ts}',
-      'src/app/global-error.{js,jsx,ts,tsx}',
-      'src/app/**/{error,layout,loading,not-found,page,template,default}.{js,jsx,ts,tsx}',
-      'src/app/**/route.{js,jsx,ts,tsx}',
-      'src/app/{manifest,sitemap,robots}.{js,ts}',
-      'src/app/**/{icon,apple-icon}.{js,jsx,ts,tsx}',
-      'src/app/**/{opengraph,twitter}-image.{js,jsx,ts,tsx}',
-      'src/pages/**/*.{js,jsx,ts,tsx}',
-      'src/boundary/root/ui/*.{js,jsx,ts,tsx}',
-      'src/boundary/**/screen.{js,jsx,ts,tsx}'
-    ]
-  },
-  entry: ['vitest.config.{js,ts}', 'config/**'],
-  ignore: [
-    '**/*.d.ts',
-    'src/**/*.stories.{ts,tsx}',
-    'src/__mocks__/**/*',
-    'src/__tests__/**/*',
-    'src/env/**/*',
-    'scripts/**/*',
-    'vitest.setup.ts',
-    'lefthook.yml',
-    'src/lib/utils.ts'
+  entry: [
+    'src/app/**/{layout,page,route}.{ts,tsx}',
+    'src/**/*.test.ts',
+    'scripts/**/*.mjs',
+    'drizzle.config.ts',
+    'eslint.config.mjs',
+    'next.config.ts',
+    'postcss.config.mjs',
+    'vitest.config.ts'
   ],
-  ignoreDependencies: [
-    '@mswjs/.+',
-    '@secretlint/.+',
-    '@storybook/.+',
-    '@types/.+',
-    '@typescript-eslint/.+',
-    'better-typescript-lib',
-    'class-variance-authority',
-    'tailwindcss-animate',
-    'tailwind-merge',
-    'autoprefixer',
-    'lucide-react',
-    'clsx'
-  ],
-  ignoreBinaries: ['lefthook'],
-  ignoreExportsUsedInFile: true
+  project: ['src/**/*.{ts,tsx}', 'scripts/**/*.mjs', '*.{ts,mjs}'],
+  ignore: ['src/data/generated/**', 'drizzle/**'],
+  ignoreDependencies: ['@types/.+']
 }
 
 export default config
