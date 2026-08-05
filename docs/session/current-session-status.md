@@ -52,6 +52,7 @@ Hyperspace projection over provenance-preserving imported data.
 - **Smoke test** — standalone home 200 with brand, catalog API 72 substances, focused graph 11 relations, unauthorized review 401, unauthorized publish 401.
 - **Review response** — repaired source relation import, ingredient linkage, graph filtering, normalized writes, provenance UI, per-record review, route compatibility, and adapter acknowledgment validation.
 - **Delivery** — commit `b87ec2c` was pushed to `origin/feat/public-supplementor-mvp-15`; Issue #15 contains the verification logs and will close when its pull request merges.
+- **CI correction** — PR #16 exposed missing coverage/Knip tooling. Added the exact CI dependencies and scripts, removed stale Storybook/setup/config artifacts, and verified coverage at 90.19% statements plus Knip with no findings.
 
 ## Resume point
 

@@ -4,8 +4,6 @@ import type {
   ComparisonMetric,
   ComparisonResult,
   EntityType,
-  Product,
-  Substance
 } from './types'
 
 export const publishedEntities = (
@@ -181,7 +179,7 @@ const priceMetric = (entity: CatalogEntity): ComparisonMetric => {
   }
 }
 
-export const metricsForEntity = (
+const metricsForEntity = (
   entity: CatalogEntity,
   snapshot: CatalogSnapshot
 ): ComparisonMetric[] => [
@@ -218,9 +216,3 @@ export const buildComparison = (
     }))
   }
 }
-
-export const isSubstance = (entity: CatalogEntity): entity is Substance =>
-  entity.entityType === 'substance'
-
-export const isProduct = (entity: CatalogEntity): entity is Product =>
-  entity.entityType === 'product'

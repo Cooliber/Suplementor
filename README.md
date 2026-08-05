@@ -53,6 +53,8 @@ do bazy z ustawionym `DATABASE_URL` przez `npm run db:migrate`.
 npm run data:import
 npm run tsc
 npm test -- --run
+npm run coverage
+npm run knip
 npm run lint
 npm run build
 ```

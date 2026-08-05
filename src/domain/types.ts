@@ -1,28 +1,28 @@
 export type EntityType = 'substance' | 'product'
-export type ReviewStatus = 'draft' | 'published' | 'rejected'
-export type SourceKind =
+type ReviewStatus = 'draft' | 'published' | 'rejected'
+type SourceKind =
   | 'local-dataset'
   | 'scientific-citation'
   | 'commercial'
   | 'regulatory'
-export type EvidenceGrade =
+type EvidenceGrade =
   | 'systematic-review'
   | 'randomized-trial'
   | 'observational'
   | 'preclinical'
   | 'citation-only'
   | 'unverified'
-export type ClaimKind = 'benefit' | 'mechanism' | 'safety' | 'interaction' | 'commercial'
-export type SubstanceKind = 'supplement' | 'medicine' | 'research-compound' | 'other'
+type ClaimKind = 'benefit' | 'mechanism' | 'safety' | 'interaction' | 'commercial'
+type SubstanceKind = 'supplement' | 'medicine' | 'research-compound' | 'other'
 
-export interface Category {
+interface Category {
   slug: string
   name: string
   description: string
   accent: string
 }
 
-export interface SourceReference {
+interface SourceReference {
   id: string
   title: string
   kind: SourceKind
@@ -33,14 +33,14 @@ export interface SourceReference {
   year?: number
 }
 
-export interface Classification {
+interface Classification {
   categorySlug: string
   confidence: number
   sourceId: string
   status: ReviewStatus
 }
 
-export interface Claim {
+interface Claim {
   id: string
   kind: ClaimKind
   text: string
@@ -49,7 +49,7 @@ export interface Claim {
   status: ReviewStatus
 }
 
-export interface SafetyProfile {
+interface SafetyProfile {
   adverseEffects: string[]
   interactions: string[]
   contraindications: string[]
@@ -57,12 +57,12 @@ export interface SafetyProfile {
   regulatoryNote?: string
 }
 
-export interface EvidenceSummary {
+interface EvidenceSummary {
   sourceIds: string[]
   grades: EvidenceGrade[]
 }
 
-export interface Substance {
+interface Substance {
   entityType: 'substance'
   id: string
   slug: string
@@ -80,7 +80,7 @@ export interface Substance {
   updatedAt: string
 }
 
-export interface SubstanceForm {
+interface SubstanceForm {
   id: string
   slug: string
   name: string
@@ -91,14 +91,14 @@ export interface SubstanceForm {
   status: ReviewStatus
 }
 
-export interface FormulaIngredient {
+interface FormulaIngredient {
   substanceFormId?: string
   rawName: string
   amount?: number
   unit?: string
 }
 
-export interface Formula {
+interface Formula {
   id: string
   slug: string
   name: string
@@ -108,7 +108,7 @@ export interface Formula {
   status: ReviewStatus
 }
 
-export interface PriceObservation {
+interface PriceObservation {
   id: string
   amount: number
   currency: string
@@ -118,7 +118,7 @@ export interface PriceObservation {
   url?: string
 }
 
-export interface Product {
+interface Product {
   entityType: 'product'
   id: string
   slug: string
@@ -134,7 +134,7 @@ export interface Product {
   updatedAt: string
 }
 
-export interface Relationship {
+interface Relationship {
   id: string
   sourceId: string
   targetId: string
@@ -144,7 +144,7 @@ export interface Relationship {
   status: ReviewStatus
 }
 
-export interface ImportStats {
+interface ImportStats {
   sourceFiles: number
   rawSubstances: number
   rawProductRows: number
@@ -174,7 +174,7 @@ export interface ComparisonMetric {
   detail: string
 }
 
-export interface ComparisonColumn {
+interface ComparisonColumn {
   entity: CatalogEntity
   metrics: ComparisonMetric[]
 }

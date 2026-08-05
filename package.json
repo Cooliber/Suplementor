@@ -9,6 +9,7 @@
     "start": "next start",
     "test": "vitest",
     "coverage": "vitest run --coverage",
+    "knip": "knip",
     "lint": "eslint src scripts drizzle.config.ts --max-warnings 0",
     "tsc": "tsc --noEmit",
     "data:import": "node scripts/import-neurology.mjs --reviewed-seed",
@@ -28,13 +29,16 @@
     "@types/node": "24.13.3",
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.4",
+    "@vitest/coverage-v8": "^4.1.10",
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.5",
     "eslint-config-next": "16.3.0",
+    "knip": "^6.31.0",
+    "lefthook": "^2.1.10",
     "tailwindcss": "4.3.3",
     "typescript": "5.9.3",
-    "vitest": "4.1.10",
-    "vite-tsconfig-paths": "6.0.5"
+    "vite-tsconfig-paths": "6.0.5",
+    "vitest": "4.1.10"
   },
   "engines": {
     "node": ">=20.9"

@@ -67,7 +67,7 @@ export const loadCatalog = async (): Promise<CatalogRead> => {
   }
 }
 
-export const publishCatalog = async (
+const publishCatalog = async (
   snapshot: CatalogSnapshot,
   publishedBy: string
 ): Promise<{ id: string; checksum: string }> => {
