@@ -23,7 +23,7 @@ Hyperspace projection over provenance-preserving imported data.
 - `done` — implement deterministic import, 21-category taxonomy, four-level domain, and provenance.
 - `done` — implement anonymous home/catalog/detail/compare/graph surfaces and APIs.
 - `done` — implement normalized PostgreSQL publication, staged record review, and fail-soft Hyperspace adapter.
-- `in_progress` — attach evidence, commit, push, then close Issue #15.
+- `done` — attach evidence, commit, push, and open the Issue-linked pull request.
 
 ## Completed slice evidence
 
@@ -51,6 +51,7 @@ Hyperspace projection over provenance-preserving imported data.
 - **Verification** — typecheck passed; tests passed 10/10; lint passed with zero warnings; production build passed; runtime dependency audit found zero vulnerabilities.
 - **Smoke test** — standalone home 200 with brand, catalog API 72 substances, focused graph 11 relations, unauthorized review 401, unauthorized publish 401.
 - **Review response** — repaired source relation import, ingredient linkage, graph filtering, normalized writes, provenance UI, per-record review, route compatibility, and adapter acknowledgment validation.
+- **Delivery** — commit `b87ec2c` was pushed to `origin/feat/public-supplementor-mvp-15`; Issue #15 contains the verification logs and will close when its pull request merges.
 
 ## Resume point
 
